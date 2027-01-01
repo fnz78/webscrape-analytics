@@ -1,0 +1,57 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging & build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Coverage & test artifacts
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Environment & sensitive configuration
+.env
+.env.local
+.env.*.local
+!.env.example
+.streamlit/secrets.toml
+
+# Generated logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Generated data & analytical outputs
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/reports/*
+!data/reports/.gitkeep
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
