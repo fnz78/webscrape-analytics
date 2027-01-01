@@ -316,32 +316,10 @@ Verified status:
 - **94% coverage** across core business logic modules (`logger.py` 100%, `pagination.py` 99%, `exporter.py` 98%, `client.py` 97%, `parser.py` 97%, `config.py` 96%, `etl.py` 94%, `validator.py` 93%, `extractor.py` 93%, `report.py` 93%, `cleaner.py` 90%)
 - **Ruff:** `All checks passed!`
 
----
-
-## 12. Screenshots
-
-Run `streamlit run app.py` and capture screenshots of your live pages into `docs/screenshots/`:
-- `dashboard.png` — KPI cards, top-rated preview, and recent scraping activity
-- `run_scraper.png` — On-demand ETL execution controls and run summary
-- `dataset_explorer.png` — Filters, sorting, interactive table, and download buttons
-- `analytics.png` — Interactive Plotly distributions and category price comparisons
-- `reports.png` — Saved TXT/JSON analytical reports viewer
-
-Once saved in `docs/screenshots/`, uncomment the links below:
-
-```markdown
-<!--
-![Dashboard](docs/screenshots/dashboard.png)
-![Run Scraper](docs/screenshots/run_scraper.png)
-![Dataset Explorer](docs/screenshots/dataset_explorer.png)
-![Analytics](docs/screenshots/analytics.png)
-![Reports](docs/screenshots/reports.png)
--->
-```
 
 ---
 
-## 13. Future Improvements
+## 12. Future Improvements
 
 - Optionally crawl individual product detail pages to populate `upc`, `description`, true breadcrumb `category`, and exact `stock_count`.
 - Add SQLite/PostgreSQL persistence backend alongside CSV and JSON exports.
@@ -352,7 +330,7 @@ Once saved in `docs/screenshots/`, uncomment the links below:
 
 ---
 
-## 14. License
+## 13. License
 
 This project is licensed under the **MIT License**. See [pyproject.toml](pyproject.toml) for package metadata.
 
